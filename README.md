@@ -1,10 +1,10 @@
 # Primer PR de Práctica
 
-Bienvenido a este repositorio de practica.
+Bienvenido a este repositorio de práctica.
 
 ## ¿Qué es esto?
 
-Este es un proyecto de ejemplo para aprender el flujo de trabajar con pull requets en GitHub.
+Este es un proyecto de ejemplo para aprender el flujo de trabajar con pull requests en GitHub.
 
 ## Instrucciones
 
@@ -15,4 +15,4 @@ Este es un proyecto de ejemplo para aprender el flujo de trabajar con pull reque
 
 ## Contribuir
 
-Las contribuciones son bienvenidas. Por favor lee las guias de contribución antes de enviar un PR.
+Las contribuciones son bienvenidas. Por favor lee las guías de contribución antes de enviar un PR.
